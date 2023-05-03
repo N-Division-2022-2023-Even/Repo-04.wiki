@@ -1,6 +1,6 @@
-# NEED STATMENT:
+# 2 NEED STATMENT:
 SEMI AUTOMATIC COFFEE VENDING MACHINE
-## QUESTION AND ANSWER
+## 2.1QUESTION AND ANSWER
 |SI.NO|QUESTION|ANSWER|OBJECTIVE/CONSTRAINT/FUNCTION|
 |-----|--------|------|-----------------------------|
 |1.|What will be the dimensions?|2x2x3 ft |constraints|
@@ -23,5 +23,7 @@ SEMI AUTOMATIC COFFEE VENDING MACHINE
 |18.|How much power will it consume?|less power consumption|objective|
 |19.|How many cups of beverages will be prepared at a time|1|constraint|
 |20.|Will it indicate when the product is ready to collect|yes|objective|
+##PROBLEM DEFINATION 1.1
+
  
 
