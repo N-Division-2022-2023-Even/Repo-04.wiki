@@ -1,3 +1,14 @@
+# 4.1 ESTABLISHING FUCTIONS
+|SI.NO|FUCTIONS|
+|-----|--------|
+|1.|Should display the product|
+|2.|Should accept user input|
+|3.|should serve the product in a container|
+
+## 3.2 FUNCTION TREE
+
+
+
 # Establishing means-morphological chart
 |SI.NO|SUB FUCTION|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
 |-----|-----------|-------|-------|-------|-------|
