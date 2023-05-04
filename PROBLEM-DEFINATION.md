@@ -25,9 +25,6 @@ SEMI AUTOMATIC COFFEE VENDING MACHINE
 |20.|Will it indicate when the product is ready to collect|yes|objective|
 
 
-## PROBLEM DEFINATION 2.1
-Design the product which vends the beverage , which is portable, has disposal facility , semi-automated ,user friendly, made up of plastic or cardboard, low maintenance, workable in all weather conditions. The machine must not exceed the dimensions of 2x2x3 ft, should perform the given task within 15 seconds, the quantity of the powder and sugar must be 10 grams each and the quantity of the milk must be 120ml, only 1 cup of beverage have to be prepared at a time, budget to build this machine must not exceed Rs.5000. The machine should display the product mane , should accept the user input and the beverage must be served in a container. 
-
 ## 2.1IDENTIFYING CLIENTS OBJECTIVES
 |SI.NO|OBJECTIVES|
 |-----|----------|
